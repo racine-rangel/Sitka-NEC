@@ -1,0 +1,102 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2709
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica-Bold;\f1\fswiss\fcharset0 Helvetica;\f2\fswiss\fcharset0 Helvetica-Oblique;
+}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;}
+{\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
+\margl1440\margr1440\vieww27860\viewh13200\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\b\fs26 \cf0 Rangel et al.  | \'93Individual metabolism drives alterations in net ecosystem calcification under ocean acidification and warming\'94
+\f1\b0\fs24 \
+\
+Link: \'93https://github.com/racine-rangel/Sitka-NEC\'94\
+\
+
+\f0\b\fs26 Authors: 
+\f1\b0\fs24 Racine E. Rangel, Kristy J. Kroeker, M.E.S. Bracken, Luke P. Miller, and Cascade J. B. Sorte\
+\
+
+\f0\b\fs26 Contact: 
+\f1\b0\fs24 Racine E. Rangel (raciner@uci.edu | racine.rangel@gmail.com)\
+\
+
+\f0\b\fs26 Info:
+\f1\b0\fs24  This repository contains the code and datasets used in the above listed manuscript. We conducted a 6-month long factorial field manipulation of pH and temperature in 14 tide pools in Sitka, Alaska, USA from March 2019 - September 2019. We measured effects of the pH and temperature manipulations on ecosystem-level function. We identified two pathways that led to shifts in ecosystem function: 1) Individual mussel (
+\f2\i M. trossulus
+\f1\i0 ) metabolism, and 2) Population-level (mussel abundance) that influenced the ecosystem function of net ecosystem calcification (NEC). \
+\
+\
+
+\f0\b\fs26 Funding:\
+\
+Contents: 
+\f1\b0\fs24 2 R scripts
+\f0\b\fs26 \
+Data: 
+\f1\b0\fs24 7 data files
+\f0\b\fs26 \
+
+\f1\b0 \
+\
+
+\f0\b \ul Data Files: Columns | Descriptions:
+\f1\b0\fs24 \ulnone \
+\
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\b \cf0 \ul \ulc0 MusselAbundance_Complete.csv - All temperature (\'b0C)\
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f1\b0 \cf0 \ulnone SampleID | Water sample ID, Date | Date of sample, Month | When sampling took place, Year | When sampling took place, DayNight | If sample was taken during day or nighttime, OnOff | If treatments were on or off, Timepoint_Water | # during each sampling event when water was collected, Completed | If there were 3 timepoints or not, MissingT | What timepoints is missing if incomplete, Pool | Tidepool #, Treatment | Manipulation treatment, Heat | If pool had a heat treatment, CO2 | If pool had a pH treatment, SA | surface area of the tidepools (m2), Volume | volume of pools (m3), \cf2 \expnd0\expndtw0\kerning0
+DeltaVolume | Change in volume after each water sampling, Time.water.collected\'a0| Time water collected, Temp | YSI Temperature \'b0C, HannapH_raw | Raw Hanna pH (mv), Salinity | in ppt, DO | Dissolved Oxygen (mg/L), Light | Light in pools, HannapH | Total scale pH, Raw.TA | Raw uncorrected TA, CorrectedTA | Offsett TA (molkg-1), CorrectedNN | Corrected Nutrients, CorrectedNitrite , CalculatedNitrate\'a0, Phosphate, NH4 | Ammonium, Date_Time | Date and time when water sample collected, TADeltaTime | Change in TA over sampling timepoints, DeltaTime | Change in time between sampling timepoints, DeltaNN | Change in nutrients, DeltaNH4 | Change in Ammonium, DeltaPO | Change in phosphate, DeltapH | Change in pH, DeltaTA_N_Norm, | Change in salinity normalized TA, NEC.mmol.m2.hr | net ecosystem calcification, Timepoint | Month timepoint, minTemp | minimum pool temperature \'b0C, MaxTemp | Maximum pool temperature, RangeTemp | Range of pool temperatures, MedianTemp | Median pool temperature, AvgTemp | Average pool temperatures, DailyAvgTemp | Daily average pool temperatures, VarTemp | Variance of pool temperatures, SDTemp, Standard deviation of pool temperatures, Low90 | 90th percentile minimum temperatures, Low95 | 95th percentile of minimum temperatures, Low99 | 99th percentile of minimum temperatures, Low10 | 10th percentile minimum temperatures, DailyMaxTemp | Daily average pool temperatures, Low90daymax, 90th percentile daily average maximum of pool temperatures, Daily95MaxTemp | Daily average 95th percentile maximum pool temperatures, Low99daymax | 99th percentile of daily maximum pool temperatures, DailyminTemp | Daily minimum pool temperatures, DailyRangeTemp | Daily range of pool temperatures, Percent | percent cover of mussels (%)
+\fs32 \
+\pard\pardeftab720\sl368\partightenfactor0
+
+\fs24 \cf2 \
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\b \cf0 \kerning1\expnd0\expndtw0 \ul MusselMR_Complete.csv\
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f1\b0 \cf0 \ulnone Same headers as 
+\f0\b \ul MusselAbundance_Complete.csv\ulnone  
+\f1\b0 + MO2 | 
+\f2\i Mytilus trossulus 
+\f1\i0 mass-specific oxygen consumption (mgO2gL)\
+\
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\b \cf0 \ul MusselWater_Complete.csv - Used to make Supplementary Figure 4\
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f1\b0 \cf0 \ulnone Same headers as 
+\f0\b \ul MusselAbundance_Complete.csv\ulnone  
+\f1\b0 - Percent. Added to this sheet: CO2sea | CO2 concentration (mmol/kg), pCO2 | CO2 partial pressure (uatm), DIC | Dissolved Inorganic Carbon (mmol/kg) | OmegaAragonite | Saturation state of aragonite in pools, OmegaCalcite | Saturation state of calcite in pools. \
+\
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\b \cf0 \ul Community_Long_MonthMusselsTogetherNEC.csv - Used to make Supplementary Figure 2\
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f1\b0 \cf0 \ulnone Month | Month of community survey, Date | Date of survey, Pool | Pool number surveyed, Species | Species ID, Percent | Percent cover of species (%), Treatment | Manipulation treatment\
+\
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\b \cf0 \ul Community_Meta_MonthMusselsTogetherNEC.csv - Used to make Figure 1B\
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f1\b0 \cf0 \ulnone Species | Species ID, Month | Month of community survey, total_percent_cover | total amount of cover in each pool for specific species, num_pools | number of pools per treatment averaged, sd_percent_cover | standard deviation of species percent cover, avg_percent_cover | average percent cover for each species, Treatment | Manipulation treatment\
+\
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\b \cf0 \ul \ulc2 FullTempDetidedDaytime_ALL_Treatment.csv & FullTempDetidedDaytime_ALL_Treatment.csv - PCA\
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f1\b0 \cf0 \ulnone month | Month | PoolName | Pool | minTemp | MaxTemp | RangeTemp | MedianTemp | AvgTemp | DailyAvgTemp | VarTemp | SDTemp | Low90 | Low95 | Low99 | Low10 | DailyMaxTemp | Low99maxTemp | DailyminTemp | DailyRangeTemp | DayNight | Treatment\
+\
+\
+\
+\
+\
+\
+}

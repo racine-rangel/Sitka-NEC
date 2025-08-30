@@ -1,0 +1,289 @@
+Species,Month,total_percent_cover,num_pools,sd_percent_cover,avg_percent_cover,Treatment
+Bare Rock,August,59.65807013,4,19.21577168,14.91451753,CO2 Added
+Bare Rock,July,78.2977459,4,19.04324462,19.57443648,CO2 Added
+Bare Rock,June,120.2617521,4,20.36174015,30.06543803,CO2 Added
+Bare Rock,March,110.2055352,4,24.00936817,27.5513838,CO2 Added
+Bare Rock,May,37.15359477,4,4.414451191,9.288398693,CO2 Added
+Bare Rock,September,93.00018822,4,23.19644121,23.25004705,CO2 Added
+Barnacles,August,10.92509417,4,1.832640318,2.731273544,CO2 Added
+Barnacles,July,12.0698751,4,1.509722272,3.017468774,CO2 Added
+Barnacles,June,5.878472222,4,1.043061133,1.469618056,CO2 Added
+Barnacles,March,18.996744,4,3.008573452,4.749185999,CO2 Added
+Barnacles,May,6.166666667,4,1.540298621,1.541666667,CO2 Added
+Barnacles,September,21.04623878,4,2.067713565,5.261559696,CO2 Added
+Brown Algae,August,0,4,0,0,CO2 Added
+Brown Algae,July,4.505494505,4,0.647471741,1.126373626,CO2 Added
+Brown Algae,June,8.547542734,4,0.594339,2.136885684,CO2 Added
+Brown Algae,March,0.476190476,4,0.097201974,0.119047619,CO2 Added
+Brown Algae,May,7.470588235,4,1.248254887,1.867647059,CO2 Added
+Brown Algae,September,1.6998557,4,0.236609355,0.424963925,CO2 Added
+Coralline Algae,August,0,4,0,0,CO2 Added
+Coralline Algae,July,0,4,0,0,CO2 Added
+Coralline Algae,June,0,4,0,0,CO2 Added
+Coralline Algae,March,0,4,0,0,CO2 Added
+Coralline Algae,May,0,4,0,0,CO2 Added
+Coralline Algae,September,0,4,0,0,CO2 Added
+Crustose Coralline,August,1.176470588,4,0.588235294,0.294117647,CO2 Added
+Crustose Coralline,July,1.538461538,4,0.769230769,0.384615385,CO2 Added
+Crustose Coralline,June,2,4,1,0.5,CO2 Added
+Crustose Coralline,March,8.333333333,4,4.166666667,2.083333333,CO2 Added
+Crustose Coralline,May,7.5,4,3.75,1.875,CO2 Added
+Crustose Coralline,September,1.980676328,4,0.580213147,0.495169082,CO2 Added
+Dead Barnacles,August,13.92857143,4,6.049505236,3.482142857,CO2 Added
+Dead Barnacles,July,0,4,0,0,CO2 Added
+Dead Barnacles,June,1.5625,4,0.78125,0.390625,CO2 Added
+Dead Barnacles,March,0,4,0,0,CO2 Added
+Dead Barnacles,May,5.882352941,4,2.941176471,1.470588235,CO2 Added
+Dead Barnacles,September,0,4,0,0,CO2 Added
+Dead Mussels,August,18.36206897,4,5.706772839,4.590517242,CO2 Added
+Dead Mussels,July,32.25806452,4,16.12903226,8.06451613,CO2 Added
+Dead Mussels,June,0,4,0,0,CO2 Added
+Dead Mussels,March,0,4,0,0,CO2 Added
+Dead Mussels,May,0,4,0,0,CO2 Added
+Dead Mussels,September,2.507936508,4,1.071986921,0.626984127,CO2 Added
+Green Algae,August,1.773399015,4,0.361770036,0.443349754,CO2 Added
+Green Algae,July,5.772671351,4,0.86743557,1.443167838,CO2 Added
+Green Algae,June,1.694444444,4,0.294709655,0.423611111,CO2 Added
+Green Algae,March,0,4,0,0,CO2 Added
+Green Algae,May,1.94379085,4,0.265646075,0.485947713,CO2 Added
+Green Algae,September,6.285714286,4,1.298350602,1.571428572,CO2 Added
+Mussel,August,108.7318893,4,23.51950957,27.18297233,CO2 Added
+Mussel,July,91.07450424,4,18.49481518,22.76862606,CO2 Added
+Mussel,June,112.721688,4,22.16414173,28.18042201,CO2 Added
+Mussel,March,118.8217338,4,24.13955831,29.70543346,CO2 Added
+Mussel,May,60.07843138,4,9.651714503,15.01960784,CO2 Added
+Mussel,September,58.58221972,4,13.65678231,14.64555493,CO2 Added
+Other Sessile Calcifying,August,5.395537525,4,0.836876074,1.348884381,CO2 Added
+Other Sessile Calcifying,July,12.53070459,4,1.294128226,3.132676147,CO2 Added
+Other Sessile Calcifying,June,2.081730769,4,0.223891328,0.520432692,CO2 Added
+Other Sessile Calcifying,March,0.37037037,4,0.06547285,0.092592593,CO2 Added
+Other Sessile Calcifying,May,7.732026144,4,1.075001394,1.933006536,CO2 Added
+Other Sessile Calcifying,September,10.83405483,4,0.990475029,2.708513708,CO2 Added
+Other Sessile Non-Calcifying,August,3.571428571,4,0.538413115,0.892857143,CO2 Added
+Other Sessile Non-Calcifying,July,1.832579185,4,0.235117142,0.458144796,CO2 Added
+Other Sessile Non-Calcifying,June,3,4,0.333949395,0.75,CO2 Added
+Other Sessile Non-Calcifying,March,5,4,0.556582326,1.25,CO2 Added
+Other Sessile Non-Calcifying,May,2.555555556,4,0.224137273,0.638888889,CO2 Added
+Other Sessile Non-Calcifying,September,9.365079365,4,1.120271882,2.341269841,CO2 Added
+Red Algae,August,266.6252535,4,13.87660962,66.65631339,CO2 Added
+Red Algae,July,248.240872,4,12.99813617,62.06021801,CO2 Added
+Red Algae,June,203.4556624,4,10.63349378,50.8639156,CO2 Added
+Red Algae,March,207.5702076,4,13.83545821,51.89255189,CO2 Added
+Red Algae,May,198.1941177,4,11.2179592,49.54852941,CO2 Added
+Red Algae,September,177.5958341,4,8.980781209,44.39895853,CO2 Added
+Bare Rock,August,35.91389234,4,5.342318626,8.978473084,Warmed
+Bare Rock,July,51.57412175,4,5.478712945,12.89353044,Warmed
+Bare Rock,June,46.5293315,4,3.508962812,11.63233288,Warmed
+Bare Rock,March,60.872826,4,18.87786651,15.2182065,Warmed
+Bare Rock,May,18.71032186,4,3.477035298,4.677580466,Warmed
+Bare Rock,September,54.2900478,4,6.151620797,13.57251195,Warmed
+Barnacles,August,18.07346835,4,2.790269301,4.518367087,Warmed
+Barnacles,July,25.44678795,4,6.007640268,6.361696987,Warmed
+Barnacles,June,12.9155923,4,2.581575696,3.228898075,Warmed
+Barnacles,March,28.92838156,4,4.63905243,7.232095389,Warmed
+Barnacles,May,9.017758046,4,2.644601155,2.254439512,Warmed
+Barnacles,September,23.74567579,4,4.245950696,5.936418948,Warmed
+Brown Algae,August,1.382239382,4,0.198290196,0.345559846,Warmed
+Brown Algae,July,15.67431851,4,2.725762807,3.918579628,Warmed
+Brown Algae,June,3.736141907,4,0.516273133,0.934035477,Warmed
+Brown Algae,March,0,4,0,0,Warmed
+Brown Algae,May,0.882352941,4,0.099362342,0.220588235,Warmed
+Brown Algae,September,0,4,0,0,Warmed
+Coralline Algae,August,0,4,0,0,Warmed
+Coralline Algae,July,0,4,0,0,Warmed
+Coralline Algae,June,0.568181818,4,0.164019963,0.142045455,Warmed
+Coralline Algae,March,0,4,0,0,Warmed
+Coralline Algae,May,0,4,0,0,Warmed
+Coralline Algae,September,0,4,0,0,Warmed
+Crustose Coralline,August,4.386100386,4,1.529191511,1.096525097,Warmed
+Crustose Coralline,July,6.642754662,4,2.300579592,1.660688666,Warmed
+Crustose Coralline,June,1.219512195,4,0.609756098,0.304878049,Warmed
+Crustose Coralline,March,10.31746032,4,2.995966046,2.57936508,Warmed
+Crustose Coralline,May,3.529411765,4,1.400280084,0.882352941,Warmed
+Crustose Coralline,September,14.69230769,4,4.25071058,3.673076923,Warmed
+Dead Barnacles,August,0,4,0,0,Warmed
+Dead Barnacles,July,0,4,0,0,Warmed
+Dead Barnacles,June,0,4,0,0,Warmed
+Dead Barnacles,March,0,4,0,0,Warmed
+Dead Barnacles,May,0,4,0,0,Warmed
+Dead Barnacles,September,0.338983051,4,0.169491526,0.084745763,Warmed
+Dead Mussels,August,2.458221024,4,0.889907059,0.614555256,Warmed
+Dead Mussels,July,0,4,0,0,Warmed
+Dead Mussels,June,0,4,0,0,Warmed
+Dead Mussels,March,0,4,0,0,Warmed
+Dead Mussels,May,0,4,0,0,Warmed
+Dead Mussels,September,0.912820513,4,0.267503618,0.228205128,Warmed
+Green Algae,August,12.60107817,4,2.81739705,3.150269543,Warmed
+Green Algae,July,3.056916208,4,0.522031477,0.764229052,Warmed
+Green Algae,June,0.911156036,4,0.102368163,0.227789009,Warmed
+Green Algae,March,0,4,0,0,Warmed
+Green Algae,May,0.588235294,4,0.147058824,0.147058824,Warmed
+Green Algae,September,14.70882225,4,3.163562163,3.677205564,Warmed
+Mussel,August,49.95315802,4,9.647577617,12.4882895,Warmed
+Mussel,July,42.93307775,4,8.776691254,10.73326944,Warmed
+Mussel,June,38.76127877,4,6.724269194,9.690319693,Warmed
+Mussel,March,36.13399027,4,6.557835014,9.033497568,Warmed
+Mussel,May,18.73917869,4,4.124859682,4.684794674,Warmed
+Mussel,September,45.99669709,4,7.223255479,11.49917427,Warmed
+Other Sessile Calcifying,August,20.88038173,4,1.995177101,5.220095433,Warmed
+Other Sessile Calcifying,July,9.084226641,4,0.892081628,2.27105666,Warmed
+Other Sessile Calcifying,June,5.466936219,4,0.491095764,1.366734055,Warmed
+Other Sessile Calcifying,March,11.80840358,4,1.148261636,2.952100896,Warmed
+Other Sessile Calcifying,May,10.59267481,4,0.932448061,2.648168702,Warmed
+Other Sessile Calcifying,September,7.684137331,4,0.644847321,1.921034333,Warmed
+Other Sessile Non-Calcifying,August,7.66693378,4,0.528389747,1.916733445,Warmed
+Other Sessile Non-Calcifying,July,4.349026092,4,0.2610077,1.087256523,Warmed
+Other Sessile Non-Calcifying,June,9.220201129,4,0.548202668,2.305050282,Warmed
+Other Sessile Non-Calcifying,March,11.20395686,4,0.81613216,2.800989216,Warmed
+Other Sessile Non-Calcifying,May,8.119866814,4,0.559356363,2.029966704,Warmed
+Other Sessile Non-Calcifying,September,3.513863537,4,0.204704688,0.878465884,Warmed
+Red Algae,August,256.8764115,4,12.45995161,64.21910286,Warmed
+Red Algae,July,303.259363,4,14.04588553,75.81484074,Warmed
+Red Algae,June,355.4034942,4,17.70921148,88.85087354,Warmed
+Red Algae,March,276.0712387,4,14.11741252,69.01780968,Warmed
+Red Algae,May,318.6570477,4,16.96187441,79.66426193,Warmed
+Red Algae,September,213.8248588,4,10.40513857,53.45621469,Warmed
+Bare Rock,August,41.56186613,3,5.744305874,13.85395538,Unmanipulated
+Bare Rock,July,29.92662474,3,3.925633666,9.97554158,Unmanipulated
+Bare Rock,June,40.92456427,3,10.47478946,13.64152142,Unmanipulated
+Bare Rock,March,43.74467179,3,12.70915912,14.58155726,Unmanipulated
+Bare Rock,May,17.36054143,3,5.966934639,5.786847143,Unmanipulated
+Bare Rock,September,33.12593703,3,12.1751662,11.04197901,Unmanipulated
+Barnacles,August,20.7505071,3,7.060965261,6.916835699,Unmanipulated
+Barnacles,July,12.2884696,3,4.451324342,4.096156534,Unmanipulated
+Barnacles,June,19.12037037,3,7.625854012,6.37345679,Unmanipulated
+Barnacles,March,44.43734016,3,16.5953134,14.81244672,Unmanipulated
+Barnacles,May,19.75389664,3,7.972418194,6.584632212,Unmanipulated
+Barnacles,September,25.79171952,3,8.572845229,8.59723984,Unmanipulated
+Brown Algae,August,1.176470588,3,0.277296777,0.392156863,Unmanipulated
+Brown Algae,July,1.299790356,3,0.263048771,0.433263452,Unmanipulated
+Brown Algae,June,3.402777778,3,0.662588611,1.134259259,Unmanipulated
+Brown Algae,March,1.25,3,0.294627825,0.416666667,Unmanipulated
+Brown Algae,May,7.119565218,3,1.467782646,2.373188406,Unmanipulated
+Brown Algae,September,1.214392803,3,0.207742226,0.404797601,Unmanipulated
+Coralline Algae,August,0,3,0,0,Unmanipulated
+Coralline Algae,July,0,3,0,0,Unmanipulated
+Coralline Algae,June,0,3,0,0,Unmanipulated
+Coralline Algae,March,0,3,0,0,Unmanipulated
+Coralline Algae,May,0,3,0,0,Unmanipulated
+Coralline Algae,September,0,3,0,0,Unmanipulated
+Crustose Coralline,August,0.172413793,3,0.09954315,0.057471264,Unmanipulated
+Crustose Coralline,July,0.188679245,3,0.108934013,0.062893082,Unmanipulated
+Crustose Coralline,June,0.196078431,3,0.113205935,0.065359477,Unmanipulated
+Crustose Coralline,March,0.217391304,3,0.125510928,0.072463768,Unmanipulated
+Crustose Coralline,May,0.188679245,3,0.108934013,0.062893082,Unmanipulated
+Crustose Coralline,September,0.172413793,3,0.09954315,0.057471264,Unmanipulated
+Dead Barnacles,August,0,3,0,0,Unmanipulated
+Dead Barnacles,July,0,3,0,0,Unmanipulated
+Dead Barnacles,June,0,3,0,0,Unmanipulated
+Dead Barnacles,March,0,3,0,0,Unmanipulated
+Dead Barnacles,May,0,3,0,0,Unmanipulated
+Dead Barnacles,September,0,3,0,0,Unmanipulated
+Dead Mussels,August,2.352941176,3,1.358471221,0.784313725,Unmanipulated
+Dead Mussels,July,0,3,0,0,Unmanipulated
+Dead Mussels,June,0,3,0,0,Unmanipulated
+Dead Mussels,March,0,3,0,0,Unmanipulated
+Dead Mussels,May,0,3,0,0,Unmanipulated
+Dead Mussels,September,0,3,0,0,Unmanipulated
+Green Algae,August,2.188235294,3,0.3339828,0.729411765,Unmanipulated
+Green Algae,July,6.711111111,3,1.386995342,2.237037037,Unmanipulated
+Green Algae,June,5.25462963,3,1.072993147,1.75154321,Unmanipulated
+Green Algae,March,0.833333333,3,0.240562612,0.277777778,Unmanipulated
+Green Algae,May,7.119565218,3,1.789274978,2.373188406,Unmanipulated
+Green Algae,September,0.941644562,3,0.22310847,0.313881521,Unmanipulated
+Mussel,August,53.8336714,3,10.38063764,17.94455713,Unmanipulated
+Mussel,July,57.01383648,3,11.45317787,19.00461216,Unmanipulated
+Mussel,June,49.97276689,3,10.11313801,16.65758896,Unmanipulated
+Mussel,March,42.6417306,3,8.183209073,14.2139102,Unmanipulated
+Mussel,May,55.91673503,3,12.41948163,18.63891168,Unmanipulated
+Mussel,September,58.27643871,3,10.54222993,19.42547957,Unmanipulated
+Other Sessile Calcifying,August,32.48681542,3,4.737460711,10.82893847,Unmanipulated
+Other Sessile Calcifying,July,27.31656185,3,4.169241033,9.105520615,Unmanipulated
+Other Sessile Calcifying,June,20.47930283,3,3.783862338,6.826434278,Unmanipulated
+Other Sessile Calcifying,March,11.63682865,3,1.848884053,3.878942882,Unmanipulated
+Other Sessile Calcifying,May,18.16037736,3,2.754823707,6.053459119,Unmanipulated
+Other Sessile Calcifying,September,33.77407451,3,5.001892671,11.25802484,Unmanipulated
+Other Sessile Non-Calcifying,August,2.477890466,3,0.254680326,0.825963489,Unmanipulated
+Other Sessile Non-Calcifying,July,3.332914047,3,0.428457472,1.110971349,Unmanipulated
+Other Sessile Non-Calcifying,June,4.21704793,3,0.398586516,1.405682643,Unmanipulated
+Other Sessile Non-Calcifying,March,53.54113385,3,7.43284501,17.84704462,Unmanipulated
+Other Sessile Non-Calcifying,May,4.196575062,3,0.458631547,1.398858354,Unmanipulated
+Other Sessile Non-Calcifying,September,25.34367431,3,3.686215611,8.447891438,Unmanipulated
+Red Algae,August,174.8596349,3,13.44372859,58.28654496,Unmanipulated
+Red Algae,July,186.7283019,3,12.43714356,62.24276729,Unmanipulated
+Red Algae,June,249.4349129,3,16.85729135,83.14497095,Unmanipulated
+Red Algae,March,151.7050298,3,11.82006407,50.56834328,Unmanipulated
+Red Algae,May,150.9751846,3,12.1998491,50.32506153,Unmanipulated
+Red Algae,September,135.9848922,3,10.03858849,45.32829739,Unmanipulated
+Bare Rock,August,21.493112,3,7.785622706,7.164370667,CO2 Added + Warmed
+Bare Rock,July,25.4887218,3,9.963186237,8.496240601,CO2 Added + Warmed
+Bare Rock,June,33.59447005,3,7.630451428,11.19815668,CO2 Added + Warmed
+Bare Rock,March,23.84615385,3,3.552924734,7.948717949,CO2 Added + Warmed
+Bare Rock,May,16.53409091,3,9.010116847,5.511363637,CO2 Added + Warmed
+Bare Rock,September,37.92626728,3,5.890906979,12.64208909,CO2 Added + Warmed
+Barnacles,August,48.14751434,3,18.05022856,16.04917145,CO2 Added + Warmed
+Barnacles,July,16.06203008,3,4.124474866,5.354010025,CO2 Added + Warmed
+Barnacles,June,9.677419355,3,3.950789908,3.225806452,CO2 Added + Warmed
+Barnacles,March,47.43589744,3,12.13816653,15.81196581,CO2 Added + Warmed
+Barnacles,May,16.19318182,3,3.742028373,5.397727273,CO2 Added + Warmed
+Barnacles,September,45.43778802,3,17.31644109,15.14592934,CO2 Added + Warmed
+Brown Algae,August,0,3,0,0,CO2 Added + Warmed
+Brown Algae,July,0.263157895,3,0.062026911,0.087719298,CO2 Added + Warmed
+Brown Algae,June,0,3,0,0,CO2 Added + Warmed
+Brown Algae,March,0,3,0,0,CO2 Added + Warmed
+Brown Algae,May,1.711956522,3,0.287921306,0.570652174,CO2 Added + Warmed
+Brown Algae,September,0.883256528,3,0.158963778,0.294418843,CO2 Added + Warmed
+Coralline Algae,August,0,3,0,0,CO2 Added + Warmed
+Coralline Algae,July,0.5,3,0.166666667,0.166666667,CO2 Added + Warmed
+Coralline Algae,June,0,3,0,0,CO2 Added + Warmed
+Coralline Algae,March,0,3,0,0,CO2 Added + Warmed
+Coralline Algae,May,0,3,0,0,CO2 Added + Warmed
+Coralline Algae,September,0,3,0,0,CO2 Added + Warmed
+Crustose Coralline,August,0.384615385,3,0.222057796,0.128205128,CO2 Added + Warmed
+Crustose Coralline,July,0,3,0,0,CO2 Added + Warmed
+Crustose Coralline,June,0,3,0,0,CO2 Added + Warmed
+Crustose Coralline,March,0,3,0,0,CO2 Added + Warmed
+Crustose Coralline,May,0,3,0,0,CO2 Added + Warmed
+Crustose Coralline,September,0,3,0,0,CO2 Added + Warmed
+Dead Barnacles,August,0.64516129,3,0.372484044,0.215053763,CO2 Added + Warmed
+Dead Barnacles,July,0,3,0,0,CO2 Added + Warmed
+Dead Barnacles,June,0,3,0,0,CO2 Added + Warmed
+Dead Barnacles,March,0,3,0,0,CO2 Added + Warmed
+Dead Barnacles,May,0,3,0,0,CO2 Added + Warmed
+Dead Barnacles,September,0.793650794,3,0.278720999,0.264550265,CO2 Added + Warmed
+Dead Mussels,August,2.024471635,3,0.690133436,0.674823878,CO2 Added + Warmed
+Dead Mussels,July,3.571428571,3,2.061965247,1.19047619,CO2 Added + Warmed
+Dead Mussels,June,0,3,0,0,CO2 Added + Warmed
+Dead Mussels,March,0,3,0,0,CO2 Added + Warmed
+Dead Mussels,May,0,3,0,0,CO2 Added + Warmed
+Dead Mussels,September,0.515873016,3,0.150235671,0.171957672,CO2 Added + Warmed
+Green Algae,August,1.379310345,3,0.398172599,0.459770115,CO2 Added + Warmed
+Green Algae,July,13.5,3,3.593712944,4.5,CO2 Added + Warmed
+Green Algae,June,5.17204301,3,1.391371246,1.724014337,CO2 Added + Warmed
+Green Algae,March,0.333333333,3,0.096225045,0.111111111,CO2 Added + Warmed
+Green Algae,May,0.625,3,0.180421959,0.208333333,CO2 Added + Warmed
+Green Algae,September,0.322580645,3,0.093121011,0.107526882,CO2 Added + Warmed
+Mussel,August,34.01856764,3,9.554250918,11.33952255,CO2 Added + Warmed
+Mussel,July,55.39473684,3,11.74001642,18.46491228,CO2 Added + Warmed
+Mussel,June,51.70122888,3,12.09232181,17.23374296,CO2 Added + Warmed
+Mussel,March,48.3974359,3,9.494455611,16.13247863,CO2 Added + Warmed
+Mussel,May,32.37401186,3,7.519762892,10.79133729,CO2 Added + Warmed
+Mussel,September,43.37941629,3,11.08651694,14.45980543,CO2 Added + Warmed
+Other Sessile Calcifying,August,9.443826474,3,1.657956311,3.147942158,CO2 Added + Warmed
+Other Sessile Calcifying,July,30.61090225,3,5.820475422,10.20363408,CO2 Added + Warmed
+Other Sessile Calcifying,June,14.60829494,3,2.913938985,4.869431645,CO2 Added + Warmed
+Other Sessile Calcifying,March,19.73076923,3,3.922352423,6.576923077,CO2 Added + Warmed
+Other Sessile Calcifying,May,41.30434783,3,8.431214695,13.76811594,CO2 Added + Warmed
+Other Sessile Calcifying,September,42.72913467,3,7.922575811,14.24304489,CO2 Added + Warmed
+Other Sessile Non-Calcifying,August,3.64250877,3,0.41748624,1.21416959,CO2 Added + Warmed
+Other Sessile Non-Calcifying,July,1.02631579,3,0.105561777,0.342105263,CO2 Added + Warmed
+Other Sessile Non-Calcifying,June,3.314132104,3,0.326197913,1.104710701,CO2 Added + Warmed
+Other Sessile Non-Calcifying,March,5.333333333,3,0.647490949,1.777777778,CO2 Added + Warmed
+Other Sessile Non-Calcifying,May,6.889204545,3,0.834316683,2.296401515,CO2 Added + Warmed
+Other Sessile Non-Calcifying,September,4.69406042,3,0.574245322,1.564686807,CO2 Added + Warmed
+Red Algae,August,215.4992727,3,13.86689566,71.8330909,CO2 Added + Warmed
+Red Algae,July,227.1898496,3,15.8841878,75.72994987,CO2 Added + Warmed
+Red Algae,June,266.3847926,3,17.50147734,88.79493088,CO2 Added + Warmed
+Red Algae,March,187.7820513,3,12.15282314,62.59401709,CO2 Added + Warmed
+Red Algae,May,167.388834,3,11.50980169,55.796278,CO2 Added + Warmed
+Red Algae,September,135.8550947,3,8.19142816,45.28503158,CO2 Added + Warmed
